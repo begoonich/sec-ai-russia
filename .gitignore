@@ -1,0 +1,6 @@
+__pycache__
+*.pyc
+.env
+data/user_uploads/*
+data/reports/*
+models/*.pth

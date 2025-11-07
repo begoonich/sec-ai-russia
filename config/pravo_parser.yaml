@@ -1,0 +1,8 @@
+base_url: "https://pravo.gov.ru"
+search_patterns:
+  - "ФСТЭК"
+  - "ФСБ"
+  - "ЦБ РФ"
+  - "ГОСТ"
+update_interval_hours: 24
+output_dir: "data/regulations"

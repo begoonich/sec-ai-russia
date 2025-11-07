@@ -1,0 +1,12 @@
+version: '3.8'
+services:
+  sec-ai:
+    build: .
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./data:/app/data
+      - ./models:/app/models
+    env_file:
+      - config/telegram_secrets.env
+    restart: unless-stopped
